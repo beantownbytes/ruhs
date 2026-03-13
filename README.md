@@ -5,13 +5,13 @@ Find the largest files and directories. A fast, cross-platform CLI tool written 
 ## Installation
 
 ```bash
-cargo install --path . --features parallel
+cargo install ruhs
 ```
 
-Or without parallel support:
+To disable parallel scanning:
 
 ```bash
-cargo install --path .
+cargo install ruhs --no-default-features
 ```
 
 ## Usage
@@ -72,7 +72,7 @@ Find the largest directories.
 
 ## Features
 
-- Optional parallel directory scanning via rayon (`--features parallel`)
+- Parallel directory scanning via rayon (enabled by default, disable with `--no-default-features`)
 - Progress spinner with real-time item count
 - Color-coded output (GB=red, MB=yellow, KB=cyan)
 - Accurate disk usage (block allocation, not apparent size) on macOS/Linux
